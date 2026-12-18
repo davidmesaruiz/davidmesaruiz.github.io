@@ -141,11 +141,11 @@ body > article h1, body > article h2, body > article h3 { -webkit-hyphens: manua
   margin: 6px 0 16px 28px;
   display: flex;
   flex-direction: column;
-  gap: 44px;
+  gap: 88px;
 }
 .teaching-photos img { width: 100%; height: auto; border-radius: 10px; display: block; }
 @media (max-width: 640px) {
-  .teaching-photos { width: 130px; margin: 4px 0 8px 14px; gap: 22px; }
+  .teaching-photos { width: 130px; margin: 4px 0 8px 14px; gap: 36px; }
   .teaching-photos img { max-width: 100% !important; border-radius: 8px; }
 }
 
