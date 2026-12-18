@@ -1,5 +1,6 @@
 ---
 layout: page
+side: true
 title: "Non-academic writing"
 hide_title: true
 ---

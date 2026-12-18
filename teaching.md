@@ -1,5 +1,6 @@
 ---
 layout: page
+side: true
 title: "Teaching"
 hide_title: true
 ---
@@ -47,7 +48,7 @@ hide_title: true
   - Marking Projects
   - Responsible for reviewing the material for the classes
  
-*For this subject I developed different tools to teach interactively<br>and more intuitively theoretical econometrics<br>([here](https://davmesrui.shinyapps.io/AoE_tutorial_1/) and [here](https://davmesrui.shinyapps.io/AoE_tutorial_2/).<br>Also available in the Software section)
+*For this subject I developed different tools to teach interactively and more intuitively theoretical econometrics<br>([here](https://davmesrui.shinyapps.io/AoE_tutorial_1/) and [here](https://davmesrui.shinyapps.io/AoE_tutorial_2/). Also available in the Software section)
 {: .teaching-note}
 
 ### Academic Course 2022/2023 (University of Edinburgh)
