@@ -40,7 +40,7 @@
 
 {% if site.external %}
 <footer>
-  <div>{{ site.description | default: site.title }}</div>
+  <div><a href="https://www.utu.fi/en" aria-label="{{ site.description | default: site.title }}"><img src="{{ "/images/logo-turku.svg" | relative_url }}" alt="{{ site.description | default: site.title }}" style="height: 44px; width: auto; display: block;"></a></div>
   {% include menu.html menu=site.external %}
 </footer>
 {% endif %}
