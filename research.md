@@ -8,13 +8,11 @@ title: ""
 <h2>Working Papers</h2>
 
 <div class="research-block">
+  <img class="research-photo" src="/images/trafalgar_sq_web.jpg" alt="Trafalgar Square" width="280" height="210" loading="lazy">
   <div class="research-text">
   <div class="paper">
     <h3 class="paper-title"><a href="https://drive.google.com/file/d/1Qg1GGhBU2GGuzi55yuqlhnCEyQN-mMF7/view?usp=sharing">The regional heterogeneous effects of property transactions taxes in England and Wales</a></h3>
-    <details class="abstract">
-      <summary>Abstract</summary>
-      <p>This paper analyses the regional heterogeneous effects of property transaction taxes in the residential housing market in England and Wales. I exploit two sources of variation. Firstly, a single tax rate is applied to transactions in some price bands and jumped at some cutoffs (slab system). After a reform in December 2014, successive bands of the purchase price were taxed at increasing rates, and the discrete jumps were replaced by changes in the slope (slice system). Using a combination of administrative and quasi-administrative data, I estimate how different the effects of both systems were in London and out of London. I find that the slab system destroyed property transactions out of London, but not in London. However, the reform to the slice system mitigated this welfare loss. To explore the mechanisms driving this variation across regions, I build a search and matching model of the ownership market that incorporates bunching. Motivated by descriptive evidence, simulations of the model suggest that sellers' search cost and sellers' transaction gains/costs explain the regional heterogeneity in the response to the tax.</p>
-    </details>
+    <p class="paper-abstract">This paper analyses the regional heterogeneous effects of property transaction taxes in the residential housing market in England and Wales. I exploit two sources of variation. Firstly, a single tax rate is applied to transactions in some price bands and jumped at some cutoffs (slab system). After a reform in December 2014, successive bands of the purchase price were taxed at increasing rates, and the discrete jumps were replaced by changes in the slope (slice system). Using a combination of administrative and quasi-administrative data, I estimate how different the effects of both systems were in London and out of London. I find that the slab system destroyed property transactions out of London, but not in London. However, the reform to the slice system mitigated this welfare loss. To explore the mechanisms driving this variation across regions, I build a search and matching model of the ownership market that incorporates bunching. Motivated by descriptive evidence, simulations of the model suggest that sellers' search cost and sellers' transaction gains/costs explain the regional heterogeneity in the response to the tax.</p>
     <details class="presented">
       <summary>Presented at (11)</summary>
       <ul>
@@ -33,17 +31,14 @@ title: ""
     </details>
   </div>
   </div>
-  <img class="research-photo" src="/images/trafalgar_sq_web.jpg" alt="Trafalgar Square" width="280" height="210" loading="lazy">
 </div>
 
 <div class="research-block">
+  <img class="research-photo" src="/images/st_andres_castle_tunnel.jpeg" alt="Tunnel" width="280" height="373" loading="lazy">
   <div class="research-text">
   <div class="paper">
     <h3 class="paper-title"><a href="https://drive.google.com/file/d/1v5QufP-uvjzgKu7GCHvOtCVgLBFIfuu5/view?usp=sharing">Crime Responses to Routine Biased Technical Change: Evidence from the US</a></h3>
-    <details class="abstract">
-      <summary>Abstract</summary>
-      <p>This paper examines the causal effects of routine-biased technological change (RBTC) on crime in the United States during 1980-2000. Using Shift-Share Instrumental Variables that exploit historical cross-commuting-zone differences in industry specialisation, I find that RBTC substantially increased arrest rates: a one standard deviation increase in routine employment share raised total arrests by approximately 19%, with violent crime arrests increasing by 43%. The effects are concentrated in violent crimes—particularly aggravated assault—and substance-abuse-related offences, while property crimes show no significant response. This pattern suggests RBTC operates through an inequality channel rather than unemployment: displaced middle-skill workers experienced wage losses and status decline that manifested in frustration-driven violent behaviour. The crime effects are concentrated among adult men—the demographic group most affected by routine task displacement—with smaller but significant effects among juveniles (intergenerational transmission) and women (drug-related arrests from household spillovers). These findings contribute to the literature on non-labour-market consequences of technological change.</p>
-    </details>
+    <p class="paper-abstract">This paper examines the causal effects of routine-biased technological change (RBTC) on crime in the United States during 1980-2000. Using Shift-Share Instrumental Variables that exploit historical cross-commuting-zone differences in industry specialisation, I find that RBTC substantially increased arrest rates: a one standard deviation increase in routine employment share raised total arrests by approximately 19%, with violent crime arrests increasing by 43%. The effects are concentrated in violent crimes—particularly aggravated assault—and substance-abuse-related offences, while property crimes show no significant response. This pattern suggests RBTC operates through an inequality channel rather than unemployment: displaced middle-skill workers experienced wage losses and status decline that manifested in frustration-driven violent behaviour. The crime effects are concentrated among adult men—the demographic group most affected by routine task displacement—with smaller but significant effects among juveniles (intergenerational transmission) and women (drug-related arrests from household spillovers). These findings contribute to the literature on non-labour-market consequences of technological change.</p>
     <details class="presented">
       <summary>Presented at (3)</summary>
       <ul>
@@ -59,10 +54,7 @@ title: ""
   </div>
   <div class="paper">
     <h3 class="paper-title">Did Low-Skilled Men Crowd Low-Skilled Women Out of the UK Labour Market?</h3>
-    <details class="abstract">
-      <summary>Abstract</summary>
-      <p>This paper examines the impact of information and communications technologies (ICT) on employment in the UK, focusing on how ICT has polarised job opportunities by skill level and gender. It explores how low-skilled men, displaced from blue-collar jobs, have moved into interpersonal occupations, potentially displacing low-skilled women, mirroring trends observed in the U.S. labour market.</p>
-    </details>
+    <p class="paper-abstract">This paper examines the impact of information and communications technologies (ICT) on employment in the UK, focusing on how ICT has polarised job opportunities by skill level and gender. It explores how low-skilled men, displaced from blue-collar jobs, have moved into interpersonal occupations, potentially displacing low-skilled women, mirroring trends observed in the U.S. labour market.</p>
     <details class="presented">
       <summary>Presented at (6)</summary>
       <ul>
@@ -76,12 +68,12 @@ title: ""
     </details>
   </div>
   </div>
-  <img class="research-photo" src="/images/st_andres_castle_tunnel.jpeg" alt="Tunnel" width="280" height="373" loading="lazy">
 </div>
 
 <h2>Published Research Papers</h2>
 
 <div class="research-block">
+  <img class="research-photo" src="/images/cramond.jpeg" alt="Cramond" width="280" height="373" loading="lazy">
   <div class="research-text">
   <div class="paper">
     <h3 class="paper-title"><a href="https://www.sciencedirect.com/science/article/pii/S0001457519302726">Hidden Figures Behind Two-Vehicle Crashes: An Assessment of the Risk and External Costs of Drunk Driving in Spain</a></h3>
@@ -92,7 +84,6 @@ title: ""
     </details>
   </div>
   </div>
-  <img class="research-photo" src="/images/cramond.jpeg" alt="Cramond" width="280" height="373" loading="lazy">
 </div>
 
 </div>
