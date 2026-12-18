@@ -160,3 +160,6 @@ body > article li { box-sizing: border-box; }
 .slides[open] > summary::before { content: "▾"; }
 .slides summary:hover { color: #000; }
 .slides ul { margin: .35em 0 .2em; }
+
+/* Teaching footnote: keep its line length in line with the lists above it */
+.teaching-note { max-width: 36em; }

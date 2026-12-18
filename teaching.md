@@ -40,16 +40,18 @@ hide_title: true
     -  Econometrics
     -  Text Analysis
 
-- Applications of Econometrics (Econometrics 2)
+- Applications of Econometrics (Econometrics 2)*
   - 5 Tutorial Groups ([students feedback](https://drive.google.com/file/d/1w3zzWZpd-AlHJJZYGzW5XquSXNwIMwA9/view?usp=sharing))
   - Piazza (Q&A Forum)
   - Helpdesks
   - Marking Projects
   - Responsible for reviewing the material for the classes
  
+*For this subject I developed different tools to teach interactively and more intuitively theoretical econometrics ([here](https://davmesrui.shinyapps.io/AoE_tutorial_1/) and [here](https://davmesrui.shinyapps.io/AoE_tutorial_2/). Also available in the Software section)
+{: .teaching-note}
 
 ### Academic Course 2022/2023 (University of Edinburgh)
-Applications of Econometrics (Econometrics 2)
+Applications of Econometrics (Econometrics 2)*
 - 7 Tutorial Groups ([students feedback](https://drive.google.com/file/d/19xJYe8zNnYhfLAHq_F1AQ5oY2uT4Tzoz/view?usp=sharing))
 - Piazza (Q&A Forum)
 - Helpdesks
