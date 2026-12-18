@@ -22,6 +22,7 @@ body > article li {
 body > article iframe { max-width: 100%; }
 
 /* ---------- Home ---------- */
+.home { max-width: 780px; margin: 0 auto; }
 .hero {
   display: flex;
   align-items: center;
@@ -51,7 +52,7 @@ body > article iframe { max-width: 100%; }
 }
 .hero-links a:hover { background: #f2f2f2; border-color: #999; }
 
-.about { max-width: 46em; }
+.welcome { font-size: 1.1em; margin: 0 0 1.2em; }
 .about h2 { margin-top: 0; }
 
 @media (max-width: 640px) {

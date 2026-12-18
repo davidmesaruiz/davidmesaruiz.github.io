@@ -3,6 +3,7 @@ layout: page
 title: ""
 ---
 
+<div class="home">
 <section class="hero">
   <img class="hero-photo" src="/images/david-480.jpg" alt="David Mesa-Ruiz" width="240" height="240">
   <div class="hero-text">
@@ -17,6 +18,8 @@ title: ""
   </div>
 </section>
 
+<p class="welcome">Hello there! Welcome to my website.</p>
+
 <section class="about">
   <h2>About Me</h2>
   <p>I'm a Postdoctoral Researcher at the University of Turku and hold a PhD in Economics from the University of Edinburgh, where my supervisors were Maia Guell and Andreas Steinhauer.</p>
@@ -25,5 +28,7 @@ title: ""
   <p>I also have experience teaching different courses in economics and advanced econometric courses.</p>
   <p>In my free time, I love learning new skills, playing tennis, enjoying theatre, and playing the ukulele.</p>
   <h2>Contact</h2>
+  <p>If you're around Southern Finland (Turku, Espoo, Helsinki) and would like to chat about research, play some tennis, or grab a coffee, feel free to get in touch!</p>
   <p><a href="mailto:davmesrui@gmail.com">davmesrui@gmail.com</a></p>
 </section>
+</div>
