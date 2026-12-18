@@ -143,6 +143,7 @@ body > article h1, body > article h2, body > article h3 { -webkit-hyphens: manua
   flex-direction: column;
   gap: 88px;
 }
+.teaching-photos.side-small { width: 200px; }
 .teaching-photos img { width: 100%; height: auto; border-radius: 10px; display: block; }
 @media (max-width: 640px) {
   .teaching-photos { width: 130px; margin: 4px 0 8px 14px; gap: 36px; }
@@ -189,4 +190,11 @@ body > article li { box-sizing: border-box; }
     margin: 0;
     width: clamp(150px, calc((100vw - 780px) / 2 - 56px), 300px);
   }
+  .teaching-photos.side-small { width: clamp(150px, calc((100vw - 780px) / 2 - 56px), 220px); }
+}
+
+.writing-list li { margin-bottom: .7em; }
+
+@media (max-width: 640px) {
+  .teaching-photos.side-small { width: 100px; }
 }
