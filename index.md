@@ -7,7 +7,7 @@ title: ""
   <div style="flex: 1; padding: 20px;">
     <p>Hello there! Welcome to my website.</p>
     <h2>About Me</h2>
-    <p>I'm a Postdoctoral Researcher at the University of Turku and hold a PhD in Economics from the University of Edinburgh, where my supervisors were Maia Guell and Andreas Steinhauer. During my PhD I was also affiliated to the Centre for Data Culture and Society and the Digital Global Development Cluster.</p>
+    <p>I'm a Postdoctoral Researcher at the University of Turku and hold a PhD in Economics from the University of Edinburgh, where my supervisors were Maia Guell and Andreas Steinhauer.</p>
     <p>My main research interests lie in the areas of Urban Economics and Real Estate, Labour Economics, Energy Economics, and Crime Economics. I am also interested in Data Science and Machine Learning applications.</p>
     <p>Before joining the PhD program, I worked for two years as a senior consultant in economics and econometrics at EY Spain and one pre-doc year at Pablo de Olavide University. I've also worked as an RA for several funded projects where the PI is Maia Guell, and as an external consultant.</p>
     <p> I also have experience teaching introductory courses in economics and advanced econometric courses. </p>
