@@ -1,11 +1,12 @@
 ---
 layout: page
 title: ""
+tab_title: "Software"
 ---
 
 ## Codes
 
-In this section I will upload different codes I have used to map Standard Ocuppation Classification (codes) across time in the UK, as well as code to merge at proeprty level Property Price Data and Zoopla Data
+In this section I will upload different codes I have used to map Standard Occupation Classification (codes) across time in the UK, as well as code to merge at property level Property Price Data and Zoopla Data
 
 ---
 ## Dashboards

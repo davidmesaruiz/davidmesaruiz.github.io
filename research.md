@@ -2,6 +2,7 @@
 layout: page
 side: true
 title: ""
+tab_title: "Research"
 ---
 
 <div class="research">
