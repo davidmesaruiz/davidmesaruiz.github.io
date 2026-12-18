@@ -72,7 +72,7 @@ title: ""
 
 <h2>Published Research Papers</h2>
 
-<div class="research-block">
+<div class="research-block tall">
   <img class="research-photo" src="/images/cramond.jpeg" alt="Cramond" width="280" height="373" loading="lazy">
   <div class="research-text">
   <div class="paper">
