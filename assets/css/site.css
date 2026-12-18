@@ -1,6 +1,10 @@
 /* Site-wide layout (loaded last). One content column, same gutters on
    header, page and footer, so every page lines up on desktop and mobile. */
-:root { --gutter: max(20px, calc((100% - 920px) / 2)); }
+:root { --gutter: 20px; }
+@media (min-width: 900px) {
+  /* wide column: side content (photos) sits near the right edge of the window */
+  :root { --gutter: max(32px, calc((100% - 1360px) / 2)); }
+}
 
 body > header,
 body > article,
@@ -13,6 +17,7 @@ body > article { padding-top: 28px; padding-bottom: 36px; }
 body > footer { padding-top: 22px; padding-bottom: 22px; }
 
 /* Left-aligned text, no automatic hyphenation (justified + hyphens split words) */
+body > article p { max-width: 64em; }
 body > article p,
 body > article li {
   text-align: left;
@@ -83,11 +88,12 @@ body > footer nav a { margin: 0; padding: 10px 12px; line-height: 0; }
 .research-block {
   display: flex;
   flex-direction: row-reverse;
+  justify-content: space-between;
   align-items: flex-start;
   gap: 32px;
   margin-bottom: 28px;
 }
-.research-text { flex: 1 1 0; min-width: 0; }
+.research-text { flex: 0 1 900px; min-width: 0; }
 .research-photo {
   flex: none;
   width: 280px;
@@ -135,11 +141,11 @@ body > article h1, body > article h2, body > article h3 { -webkit-hyphens: manua
   margin: 6px 0 16px 28px;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 44px;
 }
 .teaching-photos img { width: 100%; height: auto; border-radius: 10px; display: block; }
 @media (max-width: 640px) {
-  .teaching-photos { width: 130px; margin: 4px 0 8px 14px; gap: 10px; }
+  .teaching-photos { width: 130px; margin: 4px 0 8px 14px; gap: 22px; }
   .teaching-photos img { max-width: 100% !important; border-radius: 8px; }
 }
 

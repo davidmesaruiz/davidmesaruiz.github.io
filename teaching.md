@@ -13,6 +13,10 @@ hide_title: true
 
 ### Academic Course 2024/2025 (University of Edinburgh)
 - Applications of Econometrics (Econometrics 2)
+  - 5 Tutorial Groups ([students feedback](https://drive.google.com/file/d/1w3zzWZpd-AlHJJZYGzW5XquSXNwIMwA9/view?usp=sharing))
+  - Piazza (Q&A Forum)
+  - Helpdesks
+  - Marking Projects and Exams
   - Responsible for reviewing the material for the classes
   - <details class="slides">
     <summary>Tutorial slides (uploaded at the end of each tutorial)</summary>
