@@ -193,6 +193,7 @@ body > article li { box-sizing: border-box; }
     width: clamp(150px, calc((100% - 780px) * 0.5 - 104px), 300px);
   }
   .teaching-photos.side-small { width: clamp(150px, calc((100% - 780px) * 0.5 - 104px), 220px); }
+  .teaching-photos:not(.side-small) { gap: 160px; }
 }
 
 .writing-list li { margin-bottom: .7em; }
