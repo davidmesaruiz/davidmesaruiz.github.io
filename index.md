@@ -3,28 +3,27 @@ layout: page
 title: ""
 ---
 
-<div style="display: flex; align-items: center;">
-  <div style="flex: 1; padding: 20px;">
-    <p>Hello there! Welcome to my website.</p>
-    <h2>About Me</h2>
-    <p>I'm a Postdoctoral Researcher at the University of Turku and hold a PhD in Economics from the University of Edinburgh, where my supervisors were Maia Guell and Andreas Steinhauer.</p>
-    <p>My main research interests lie in the areas of Urban Economics, Labour Economics, Energy Economics, and Crime Economics. I am also interested in Data Science and Machine Learning applications.</p>
-    <p>Before joining the PhD program, I worked for two years as a senior consultant in economics and econometrics at EY Spain and one pre-doc year at Pablo de Olavide University. I've also worked as an RA for several funded projects where the PI is Maia Guell, and as an external consultant.</p>
-    <p> I also have experience teaching different courses in economics and advanced econometric courses. </p>
-    <p> In my free time, I love learning new skills, playing tennis, enjoying theatre, and playing the ukulele. </p>      
+<section class="hero">
+  <img class="hero-photo" src="/images/david-480.jpg" alt="David Mesa-Ruiz" width="240" height="240">
+  <div class="hero-text">
+    <h1>David Mesa-Ruiz</h1>
+    <p class="hero-role">Postdoctoral Researcher<br>University of Turku</p>
+    <p class="hero-links">
+      <a href="/CV/">CV</a>
+      <a href="/research/">Research</a>
+      <a href="https://www.linkedin.com/in/davidmesaruiz/">LinkedIn</a>
+      <a href="mailto:davmesrui@gmail.com">Email</a>
+    </p>
   </div>
-  <div style= "max-width: 40%; padding: 20px;">
-    <img src="/images/dmr_gimage.jpg" alt="Pic of David">
-  </div>
-</div>
+</section>
 
-
-<div style="display: flex; align-items: center;">
-  <div style="flex: 1; padding: 20px;">
-    <h2>Contact</h2>
-    <p>davmesrui@gmail.com</p>
-  </div>
-  <div style= "max-width: 50%; padding: 20px;">
-    <img src="/images/flags.jpeg" alt="Flags" width="85%" height="85%">
-  </div>
-</div>
+<section class="about">
+  <h2>About Me</h2>
+  <p>I'm a Postdoctoral Researcher at the University of Turku and hold a PhD in Economics from the University of Edinburgh, where my supervisors were Maia Guell and Andreas Steinhauer.</p>
+  <p>My main research interests lie in the areas of Urban Economics, Labour Economics, Energy Economics, and Crime Economics. I am also interested in Data Science and Machine Learning applications.</p>
+  <p>Before joining the PhD program, I worked for two years as a senior consultant in economics and econometrics at EY Spain and one pre-doc year at Pablo de Olavide University. I've also worked as an RA for several funded projects where the PI is Maia Guell, and as an external consultant.</p>
+  <p>I also have experience teaching different courses in economics and advanced econometric courses.</p>
+  <p>In my free time, I love learning new skills, playing tennis, enjoying theatre, and playing the ukulele.</p>
+  <h2>Contact</h2>
+  <p><a href="mailto:davmesrui@gmail.com">davmesrui@gmail.com</a></p>
+</section>
