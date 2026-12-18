@@ -129,17 +129,28 @@ body > footer nav a { margin: 0; padding: 10px 12px; line-height: 0; }
 body > article h1, body > article h2, body > article h3 { -webkit-hyphens: manual; hyphens: manual; }
 
 /* ---------- Teaching ---------- */
-.teaching-photo {
+.teaching-photos {
   float: right;
   width: 320px;
-  height: auto;
   margin: 6px 0 16px 28px;
-  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 }
+.teaching-photos img { width: 100%; height: auto; border-radius: 10px; display: block; }
 @media (max-width: 640px) {
-  .teaching-photo { width: 130px; max-width: 130px !important; margin: 4px 0 8px 14px; border-radius: 8px; }
+  .teaching-photos { width: 130px; margin: 4px 0 8px 14px; gap: 10px; }
+  .teaching-photos img { max-width: 100% !important; border-radius: 8px; }
 }
 
 /* Keep list indentation on mobile (the older mobile CSS flattened every list) */
 body > article ul, body > article ol { padding-left: 1.5em !important; box-sizing: border-box; }
 body > article li { box-sizing: border-box; }
+
+/* Collapsible tutorial-slides list (Teaching) */
+.slides summary { cursor: pointer; list-style: none; }
+.slides summary::-webkit-details-marker { display: none; }
+.slides summary::before { content: "▸"; display: inline-block; width: 1.1em; color: #888; }
+.slides[open] > summary::before { content: "▾"; }
+.slides summary:hover { color: #000; }
+.slides ul { margin: .35em 0 .2em; }
