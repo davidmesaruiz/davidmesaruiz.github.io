@@ -8,6 +8,7 @@ hide_title: true
 <div class="teaching-photos">
   <img src="/images/foto_1_web.jpg" alt="Forest path" width="320" height="427" loading="lazy">
   <img src="/images/meadows_web.jpg" alt="The Meadows, Edinburgh" width="320" height="531" loading="lazy">
+  <img src="/images/tunnel_web.jpg" alt="Tunnel at St Andrews Castle" width="320" height="427" loading="lazy">
 </div>
 
 <header><h1>Teaching</h1></header>
