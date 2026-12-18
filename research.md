@@ -34,7 +34,7 @@ title: ""
 </div>
 
 <div class="research-block">
-  <img class="research-photo" src="/images/st_andres_castle_tunnel.jpeg" alt="Tunnel" width="280" height="373" loading="lazy">
+  <img class="research-photo" src="/images/gullane_web.jpg" alt="Gullane beach" width="280" height="210" loading="lazy">
   <div class="research-text">
   <div class="paper">
     <h3 class="paper-title"><a href="https://drive.google.com/file/d/1v5QufP-uvjzgKu7GCHvOtCVgLBFIfuu5/view?usp=sharing">Crime Responses to Routine Biased Technical Change: Evidence from the US</a></h3>

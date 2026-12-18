@@ -3,6 +3,8 @@ layout: page
 title: "Teaching"
 ---
 
+<img class="teaching-photo" src="/images/foto_1_web.jpg" alt="Forest path" width="260" height="347" loading="lazy">
+
 ### Academic Course 2024/2025 (University of Edinburgh)
 - Applications of Econometrics (Econometrics 2)
   - Responsible for reviewing the material for the classes
