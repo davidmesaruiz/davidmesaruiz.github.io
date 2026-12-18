@@ -83,7 +83,7 @@ body > footer nav a { margin: 0; padding: 10px 12px; line-height: 0; }
 .research-block {
   display: flex;
   flex-direction: row-reverse;
-  align-items: center;
+  align-items: flex-start;
   gap: 32px;
   margin-bottom: 28px;
 }
@@ -92,6 +92,7 @@ body > footer nav a { margin: 0; padding: 10px 12px; line-height: 0; }
   flex: none;
   width: 280px;
   height: auto;
+  margin-top: 4px;
   border-radius: 10px;
 }
 .paper { margin-bottom: 26px; }
@@ -130,13 +131,13 @@ body > article h1, body > article h2, body > article h3 { -webkit-hyphens: manua
 /* ---------- Teaching ---------- */
 .teaching-photo {
   float: right;
-  width: 260px;
+  width: 320px;
   height: auto;
   margin: 6px 0 16px 28px;
   border-radius: 10px;
 }
 @media (max-width: 640px) {
-  .teaching-photo { width: 110px; max-width: 110px !important; margin: 4px 0 8px 14px; border-radius: 8px; }
+  .teaching-photo { width: 130px; max-width: 130px !important; margin: 4px 0 8px 14px; border-radius: 8px; }
 }
 
 /* Keep list indentation on mobile (the older mobile CSS flattened every list) */
