@@ -6,7 +6,7 @@ title: ""
   You can download my CV <a href="https://drive.google.com/file/d/1SPON4jceXCDbCLDkIAKQEAFGrDjxEo4A/view?usp=drive_link" download>here</a>
 </div>
 
-<iframe src="https://drive.google.com/file/d/1SPON4jceXCDbCLDkIAKQEAFGrDjxEo4A/preview" width="1000" height="700" allow="autoplay"></iframe>
+<iframe class="wide-embed" src="https://drive.google.com/file/d/1SPON4jceXCDbCLDkIAKQEAFGrDjxEo4A/preview" height="900" allow="autoplay"></iframe>
 
 <!--
   <div style="display: flex; align-items: center;">

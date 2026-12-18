@@ -90,7 +90,7 @@ body > footer nav a { margin: 0; padding: 10px 12px; line-height: 0; }
   flex-direction: row-reverse;
   justify-content: space-between;
   align-items: flex-start;
-  gap: 32px;
+  gap: 48px;
   margin-bottom: 28px;
 }
 .research-text { flex: 0 1 900px; min-width: 0; }
@@ -138,7 +138,7 @@ body > article h1, body > article h2, body > article h3 { -webkit-hyphens: manua
 .teaching-photos {
   float: right;
   width: 240px;
-  margin: 6px 0 16px 28px;
+  margin: 6px 0 16px 44px;
   display: flex;
   flex-direction: column;
   gap: 88px;
@@ -164,8 +164,8 @@ body > article li { box-sizing: border-box; }
 
 
 /* ---------- Photos in the right margin (wide screens) ---------- */
-@media (min-width: 1200px) {
-  :root { --rphoto: clamp(150px, calc((100vw - 780px) / 2 - 56px), 280px); }
+@media (min-width: 1240px) {
+  :root { --rphoto: clamp(150px, calc((100vw - 780px) / 2 - 80px), 280px); }
   body > article { position: relative; }
 
   /* Research: each photo sits in the margin, level with the top of its block */
@@ -174,7 +174,7 @@ body > article li { box-sizing: border-box; }
   .research-photo {
     position: absolute;
     top: 4px;
-    left: calc(100% + 32px);
+    left: calc(100% + 56px);
     margin: 0;
     width: var(--rphoto);
   }
@@ -185,16 +185,38 @@ body > article li { box-sizing: border-box; }
   .teaching-photos {
     position: absolute;
     top: 34px;
-    left: calc(100% - var(--gutter) + 32px);
+    left: calc(100% - var(--gutter) + 56px);
     float: none;
     margin: 0;
-    width: clamp(150px, calc((100vw - 780px) / 2 - 56px), 300px);
+    width: clamp(150px, calc((100vw - 780px) / 2 - 80px), 300px);
   }
-  .teaching-photos.side-small { width: clamp(150px, calc((100vw - 780px) / 2 - 56px), 220px); }
+  .teaching-photos.side-small { width: clamp(150px, calc((100vw - 780px) / 2 - 80px), 220px); }
 }
 
 .writing-list li { margin-bottom: .7em; }
 
 @media (max-width: 640px) {
   .teaching-photos.side-small { width: 100px; }
+}
+
+/* Pressing a menu link made it bold, which shifted the centred menu so the click missed
+   (the "Non-academic writing" link would not open). Keep the weight constant. */
+body > header a:active,
+body > header a.active { font-weight: inherit; }
+
+/* ---------- Wide embeds (CV viewer, dashboards): wider than the text column ---------- */
+.wide-embed {
+  display: block;
+  border: 0;
+  width: 100%;
+  max-width: 100% !important;
+}
+@media (min-width: 900px) {
+  .wide-embed {
+    width: min(1200px, calc(100vw - 64px));
+    max-width: none !important;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+  }
 }
